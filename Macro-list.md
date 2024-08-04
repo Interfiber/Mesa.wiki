@@ -16,6 +16,11 @@ Arguments: FileName(FilePath)
 CanEval: true
 Description: Add a file to the projects list of files to build
 
+## Include
+Arguments: IncludeDir(FilePath)
+CanEval: true
+Description: Appends the given directory to the include path for this project at build time
+
 ## Property
 Arguments: ArgumentName(WorkspaceProperty) ArgumentData(String/Any)
 CanEval: false
