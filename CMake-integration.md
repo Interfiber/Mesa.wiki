@@ -82,5 +82,5 @@ Resolving symlinks looks like the following(in C++):
 
 ## Notes
 * When importing a CMake project the configuration, and build step will have to be ran during Makefile generation, this makes the Makefile non-portable!
-* If you're library isn't being detected with PackageCMake see the resolving CMake artifacts section
+* If you're library isn't being detected with PackageCMake macro see the resolving CMake artifacts section
 * Importing CMake projects requires CMake to be installed, along with the all required dependencies the project may require
